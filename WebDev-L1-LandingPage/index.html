@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApexTelemetry — Real-Time Formula 1 Analytics & Pit Wall Data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">APEX<span>TELEMETRY</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#features">Telemetry</a></li>
+          <li><a href="#circuits">Live Timing</a></li>
+          <li><a href="#tiers">Pit Wall Passes</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">2026 SEASON LIVE DATA ENGINE</span>
+          <h1>Every Millisecond.<br />Decoded From The Pit Wall.</h1>
+          <p class="hero-subheadline">
+            Track live tyre degradation, micro-sector deltas, ERS deployment, and race strategy simulations in real time across every Grand Prix weekend.
+          </p>
+          <div class="hero-actions">
+            <a href="#tiers" class="btn btn-primary">Launch Live Pit Wall</a>
+            <a href="#features" class="btn btn-secondary">Explore Metrics</a>
+          </div>
+        </div>
+
+        <!-- CSS-Only Telemetry Preview Card -->
+        <div class="telemetry-card" aria-label="Sample Driver Telemetry Card">
+          <div class="card-header">
+            <span class="driver-tag">LEC • #16</span>
+            <span class="live-dot">LIVE SECTOR 3</span>
+          </div>
+          <div class="stat-row">
+            <div>
+              <span class="stat-label">FASTEST LAP</span>
+              <p class="stat-value">1:10.482</p>
+            </div>
+            <div>
+              <span class="stat-label">TOP SPEED</span>
+              <p class="stat-value">342 <small>KM/H</small></p>
+            </div>
+          </div>
+          <div class="bars">
+            <div class="bar-group">
+              <div class="bar-label"><span>THROTTLE</span><span>98%</span></div>
+              <div class="bar-track"><div class="bar-fill throttle"></div></div>
+            </div>
+            <div class="bar-group">
+              <div class="bar-label"><span>ERS BATTERY</span><span>84%</span></div>
+              <div class="bar-track"><div class="bar-fill ers"></div></div>
+            </div>
+            <div class="bar-group">
+              <div class="bar-label"><span>SOFT TYRE LIFE</span><span>76%</span></div>
+              <div class="bar-track"><div class="bar-fill tyre"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section 1: Core Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CORE CAPABILITIES</span>
+          <h2>Built for Race Engineers & Die-Hard Fans</h2>
+          <p>Sub-second data streams parsed directly from timing loops and onboard sensors.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">01</div>
+            <h3>Micro-Sector Delta Maps</h3>
+            <p>Compare braking points, apex speeds, and throttle application between any two drivers on the grid lap by lap.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">02</div>
+            <h3>Tyre Degradation Predictor</h3>
+            <p>Calculate exact pit-window undercut and overcut margins using live compound thermal and lap-time drop-off curves.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">03</div>
+            <h3>Team Radio & Race Control</h3>
+            <p>Synchronized FIA race control flags, track limit warnings, and searchable pit-to-car transcripts without broadcast delay.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section 2: Live Weekend Coverage -->
+    <section class="section section-alt" id="circuits">
+      <div class="container split-layout">
+        <div class="split-text">
+          <span class="section-kicker">FULL WEEKEND COVERAGE</span>
+          <h2>From FP1 Setup Runs to the Chequered Flag</h2>
+          <p>
+            Broadcast graphics only show a fraction of what happens on track. ApexTelemetry gives you multi-screen pit wall access across Practice, Sprint Qualifying, Qualifying, and Sunday's Grand Prix.
+          </p>
+          <ul class="checklist">
+            <li>Live GPS driver tracker with corner-by-corner speed traps</li>
+            <li>Historical stint pace comparison across Soft, Medium, and Hard compounds</li>
+            <li>Weather radar with track surface temperature and wind vector shifts</li>
+          </ul>
+        </div>
+
+        <div class="schedule-box">
+          <h3>Sample Session Telemetry Feed</h3>
+          <div class="session-item">
+            <span class="session-code">FP1 / FP2</span>
+            <span>Long-run fuel load & aero rake correlation</span>
+          </div>
+          <div class="session-item">
+            <span class="session-code">QUALI</span>
+            <span>Mini-sector purple/green theoretical best lap builder</span>
+          </div>
+          <div class="session-item">
+            <span class="session-code">RACE</span>
+            <span>Gap-to-leader evolution & safety car pit window alerts</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section 3: Pricing / Passes -->
+    <section class="section" id="tiers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ACCESS PASSES</span>
+          <h2>Choose Your Pit Wall Tier</h2>
+          <p>Flexible plans whether you follow a single race weekend or all 24 Grands Prix.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Paddock Free</h3>
+            <p class="price">₹0 <span>/ forever</span></p>
+            <p class="price-desc">Essential live leaderboard and gap intervals for casual race viewing.</p>
+            <ul>
+              <li>Live timing tower & tyre compounds</li>
+              <li>FIA Race Control feed</li>
+              <li>Post-race lap time summaries</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-full">Start Free</a>
+          </article>
+
+          <article class="price-card featured">
+            <span class="popular-tag">MOST POPULAR</span>
+            <h3>Race Engineer Pro</h3>
+            <p class="price">₹499 <span>/ season</span></p>
+            <p class="price-desc">Complete telemetry channels, speed traces, and strategy simulators.</p>
+            <ul>
+              <li>Full throttle, brake, gear & RPM traces</li>
+              <li>2-driver ghost lap overlay comparison</li>
+              <li>Live pit-window undercut calculator</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full">Get Season Pass</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo">APEX<span>TELEMETRY</span></a>
+        <p class="footer-note">Independent motorsport data visualization & race strategy interface.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#features">Telemetry</a></li>
+          <li><a href="#circuits">Live Timing</a></li>
+          <li><a href="#tiers">Pit Wall Passes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact & Social</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:pitwall@apextelemetry.example">pitwall@apextelemetry.example</a></li>
+          <li><a href="#">GitHub • @Darshan908022</a></li>
+          <li><a href="#">LinkedIn • ApexTelemetry</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ApexTelemetry. Built for Oasis Infobyte Web Development Internship (Level 1 — Task 1).</p>
+    </div>
+  </footer>
+</body>
+</html>
